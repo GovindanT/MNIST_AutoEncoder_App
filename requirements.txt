@@ -1,5 +1,5 @@
 streamlit==1.41.1
-tensorflow==2.20.0
-keras==3.12.0
-numpy>=1.26,<2.2
-Pillow>=10.0
+tensorflow
+keras
+numpy
+Pillow
